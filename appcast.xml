@@ -3,6 +3,25 @@
     <channel>
         <title>Ahoy</title>
         <item>
+            <title>2.16.0</title>
+            <pubDate>Tue, 22 Dec 2026 14:43:14 +0200</pubDate>
+            <sparkle:version>87</sparkle:version>
+            <sparkle:shortVersionString>2.16.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- New online service: Groq. One Groq key makes transcripts, live captions, summaries and Ask answers, and it works with Groq's free plan. Add the key in Settings → API Keys, or pick Groq in the setup wizard.
+- Transcripts label Me and Others, or Speaker 1, 2… with Speaker separation. Silence isn't sent.
+- When Groq's free limit is reached, the call shows when it will continue and carries on by itself, also after a restart. To have the transcript right away, pick another engine under Options.
+- Live captions with Groq come about every 30 seconds of speech on a free key, and at each pause on a Developer key. If the limit is reached, captions stop and the recording goes on.
+- Groq can write insights (Settings → Insights) with a choice of three models. On the free plan a very long call may not fit; Ahoy then says so.
+- With "Don't keep call audio" on, Groq needs a Developer key, because nothing would be left to transcribe if the free limit ran out.
+- Errors from a custom insights endpoint show only the server's message.
+]]></description>
+            <enclosure url="https://github.com/razvanbalsan/ahoy-releases/releases/download/downloads/Ahoy-2.16.0.dmg" length="26251244" type="application/octet-stream" sparkle:edSignature="ByKJ2sJkRdCc+STmTYtWV4N66aECdvYZ/b56UFX8fm4hsm77R9pTxbQdoAEQjA6zpJmCru/TRUfFAlOmQkDUAw=="/>
+        </item>
+        <item>
             <title>2.15.0</title>
             <pubDate>Thu, 26 Nov 2026 11:27:38 +0200</pubDate>
             <sparkle:version>86</sparkle:version>
@@ -35,19 +54,6 @@
 - Transcript-only calls can't be transcribed again, played back or split by speaker, because there is no audio. Imported files lose their audio once they are transcribed.
 ]]></description>
             <enclosure url="https://github.com/razvanbalsan/ahoy-releases/releases/download/downloads/Ahoy-2.14.0.dmg" length="25542069" type="application/octet-stream" sparkle:edSignature="flCVyFu2cqfH2eeiTLJvGOsEkN3qKcfCiKcQYDf+ZAMPFbFBOewfgiAU7rVyNTWc2zdUsYuIwZIlwOk9/OPyBQ=="/>
-        </item>
-        <item>
-            <title>2.13.2</title>
-            <pubDate>Fri, 13 Nov 2026 15:46:34 +0200</pubDate>
-            <sparkle:version>84</sparkle:version>
-            <sparkle:shortVersionString>2.13.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Changes
-
-- Pressing Space on an action item's Edit button from the keyboard now puts the cursor in the editor, so you can type straight away. Before, focus moved on to Send to Reminders.
-]]></description>
-            <enclosure url="https://github.com/razvanbalsan/ahoy-releases/releases/download/downloads/Ahoy-2.13.2.dmg" length="25527366" type="application/octet-stream" sparkle:edSignature="GYhB3bO0roUoCgXzuF9ODbTQg4oUV5ZhrMGD+tdN2PnOX4YHY6DU2zL5cv9Q9De+fyutIXXYSfK2NgdlB2RcBg=="/>
         </item>
     </channel>
 </rss>
